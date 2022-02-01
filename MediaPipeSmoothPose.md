@@ -1,0 +1,30 @@
+# MediaPipeSmoothPose
+Skeleton Smoothing
+```javascript
+const smoother = new MediapipeSmoothPose()
+// or with parameters
+const smoother = new MediapipeSmoothPose({
+  lerpAmount: 0.33, // range [0-1], 0 is slowest, used by lerp()
+  dampAmount: 0.1, // range ~1-10 [0 is fastest], used by smoothDamp()
+  dampMaxSpeed: Infinity // max speed, used by smoothDamp()
+})
+```
+### .target(MediapipeSkeleton)
+Update with the last skeleton results from MediaPipeClient
+```javascript
+mediaPipe.addEventListener('pose', (event) => {
+  smoother.target(event.data.skeleton)
+})
+```
+## Retrieve smoothing
+Use it on your draw loop.
+### .smoothDamp()
+Recommended
+```javascript
+const pose = smoother.smoothDamp() // updates and returns lerped MediapipeSkeleton or undefined (if nobody is here)
+```
+### .lerp()
+Alternative
+```javascript
+const pose = smoother.lerp() // updates and returns smoothened MediapipeSkeleton or undefined (if nobody is here)
+```
