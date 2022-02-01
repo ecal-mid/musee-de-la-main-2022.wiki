@@ -1,3 +1,6 @@
+# Documentation
+Find it in the right column.
+
 # Examples
 1. **download boilerplates** ([folder](https://github.com/ecal-mid/musee-de-la-main-2022/tree/main/boilerplates), [download](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/ecal-mid/musee-de-la-main-2022/tree/7c337190f793f5b7656cfee02ca31ffe693cf20f/boilerplates))
 3. Run these folders with a http server / live server
