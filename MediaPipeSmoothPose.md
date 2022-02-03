@@ -17,6 +17,7 @@ Update with the last skeleton results from MediaPipeClient
 ```javascript
 mediaPipe.addEventListener('pose', (event) => {
   smoother.target(event.data.skeleton)
+  // smoother.target(event.data.skeletonNormalized)
 })
 ```
 ## Retrieve smoothing
