@@ -26,11 +26,15 @@ Use it on your draw loop.
 + Recommended over .lerp()
 ```
 ```javascript
-const pose = smoother.smoothDamp() // updates and returns lerped MediapipeSkeleton or undefined (if nobody is here)
-// yourSkeleton.update(pose)
+// updates and returns lerped MediapipeSkeleton or undefined (if nobody is here)
+const pose = smoother.smoothDamp()
+
+yourSkeleton.update(pose)
 ```
 ### .lerp()
 ```javascript
-const pose = smoother.lerp() // updates and returns smoothened MediapipeSkeleton or undefined (if nobody is here)
-// yourSkeleton.update(pose)
+// updates and returns smoothened MediapipeSkeleton or undefined (if nobody is here)
+const pose = smoother.lerp()
+
+yourSkeleton.update(pose)
 ```
