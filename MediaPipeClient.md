@@ -27,43 +27,43 @@ mediaPipe.addEventListener('pose', (event) => {
 
 })
 ```
-Skeleton schema
+skeleton object:
 ```javascript
-
-Landmark as { x: 0, y: 0, z: 0, visibility: 0 }
-MEDIA_PIPE_BODY_PARTS = {
-  NOSE: Landmark,
-  LEFT_EYE_INNER: Landmark,
-  LEFT_EYE: Landmark,
-  LEFT_EYE_OUTER: Landmark,
-  RIGHT_EYE_INNER: Landmark,
-  RIGHT_EYE: Landmark,
-  RIGHT_EYE_OUTER: Landmark,
-  LEFT_EAR: Landmark,
-  RIGHT_EAR: Landmark,
-  LEFT_RIGHT: Landmark,
-  RIGHT_LEFT: Landmark,
-  LEFT_SHOULDER: Landmark,
-  RIGHT_SHOULDER: Landmark,
-  LEFT_ELBOW: Landmark,
-  RIGHT_ELBOW: Landmark,
-  LEFT_WRIST: Landmark,
-  RIGHT_WRIST: Landmark,
-  LEFT_PINKY: Landmark,
-  RIGHT_PINKY: Landmark,
-  LEFT_INDEX: Landmark,
-  RIGHT_INDEX: Landmark,
-  LEFT_THUMB: Landmark,
-  RIGHT_THUMB: Landmark,
-  LEFT_HIP: Landmark,
-  RIGHT_HIP: Landmark,
-  LEFT_KNEE: Landmark,
-  RIGHT_KNEE: Landmark,
-  LEFT_ANKLE: Landmark,
-  RIGHT_ANKLE: Landmark,
-  LEFT_HEEL: Landmark,
-  RIGHT_HEEL: Landmark,
-  LEFT_FOOT_INDEX: Landmark,
-  RIGHT_FOOT_INDEX: Landmark
+console.log(event.data.skeleton)
+// returns
+{
+  NOSE: { x: 0, y: 0, z: 0, visibility: 0 },
+  LEFT_EYE_INNER: { x: 0, y: 0, z: 0, visibility: 0 },
+  LEFT_EYE: { x: 0, y: 0, z: 0, visibility: 0 },
+  LEFT_EYE_OUTER: { x: 0, y: 0, z: 0, visibility: 0 },
+  RIGHT_EYE_INNER: { x: 0, y: 0, z: 0, visibility: 0 },
+  RIGHT_EYE: { x: 0, y: 0, z: 0, visibility: 0 },
+  RIGHT_EYE_OUTER: { x: 0, y: 0, z: 0, visibility: 0 },
+  LEFT_EAR: { x: 0, y: 0, z: 0, visibility: 0 },
+  RIGHT_EAR: { x: 0, y: 0, z: 0, visibility: 0 },
+  LEFT_RIGHT: { x: 0, y: 0, z: 0, visibility: 0 },
+  RIGHT_LEFT: { x: 0, y: 0, z: 0, visibility: 0 },
+  LEFT_SHOULDER: { x: 0, y: 0, z: 0, visibility: 0 },
+  RIGHT_SHOULDER: { x: 0, y: 0, z: 0, visibility: 0 },
+  LEFT_ELBOW: { x: 0, y: 0, z: 0, visibility: 0 },
+  RIGHT_ELBOW: { x: 0, y: 0, z: 0, visibility: 0 },
+  LEFT_WRIST: { x: 0, y: 0, z: 0, visibility: 0 },
+  RIGHT_WRIST: { x: 0, y: 0, z: 0, visibility: 0 },
+  LEFT_PINKY: { x: 0, y: 0, z: 0, visibility: 0 },
+  RIGHT_PINKY: { x: 0, y: 0, z: 0, visibility: 0 },
+  LEFT_INDEX: { x: 0, y: 0, z: 0, visibility: 0 },
+  RIGHT_INDEX: { x: 0, y: 0, z: 0, visibility: 0 },
+  LEFT_THUMB: { x: 0, y: 0, z: 0, visibility: 0 },
+  RIGHT_THUMB: { x: 0, y: 0, z: 0, visibility: 0 },
+  LEFT_HIP: { x: 0, y: 0, z: 0, visibility: 0 },
+  RIGHT_HIP: { x: 0, y: 0, z: 0, visibility: 0 },
+  LEFT_KNEE: { x: 0, y: 0, z: 0, visibility: 0 },
+  RIGHT_KNEE: { x: 0, y: 0, z: 0, visibility: 0 },
+  LEFT_ANKLE: { x: 0, y: 0, z: 0, visibility: 0 },
+  RIGHT_ANKLE: { x: 0, y: 0, z: 0, visibility: 0 },
+  LEFT_HEEL: { x: 0, y: 0, z: 0, visibility: 0 },
+  RIGHT_HEEL: { x: 0, y: 0, z: 0, visibility: 0 },
+  LEFT_FOOT_INDEX: { x: 0, y: 0, z: 0, visibility: 0 },
+  RIGHT_FOOT_INDEX: { x: 0, y: 0, z: 0, visibility: 0 }
 }
 ```
