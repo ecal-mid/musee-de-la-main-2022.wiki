@@ -27,7 +27,7 @@ mediaPipe.addEventListener('pose', (event) => {
 
 })
 ```
-skeleton object:
+Skeleton object:
 ```javascript
 console.log(event.data.skeleton)
 // returns
