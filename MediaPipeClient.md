@@ -30,7 +30,7 @@ mediaPipe.addEventListener('pose', (event) => {
 Skeleton object:
 ```javascript
 console.log(event.data.skeleton)
-// returns
+// returns:
 {
   NOSE: { x: 0, y: 0, z: 0, visibility: 0 },
   LEFT_EYE_INNER: { x: 0, y: 0, z: 0, visibility: 0 },
