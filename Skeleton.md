@@ -1,5 +1,8 @@
 # Skeleton
 Utilitary class to show keypoints
+```html
+<script src="https://mediapipe.ecal-mid.ch/scripts/skeleton.js" type="module"></script>
+```
 ```javascript
 const skeleton = new Skeleton()
 ```
