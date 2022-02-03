@@ -1,4 +1,8 @@
 # MediaPipeClient
+Client to retrieve mediapipe pose
+```html
+<script src="https://mediapipe.ecal-mid.ch/scripts/mediapipe-client.js" type="module"></script>
+```
 ```javascript
 const mediaPipe = new MediaPipeClient()
 ```
