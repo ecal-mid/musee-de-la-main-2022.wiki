@@ -22,13 +22,14 @@ mediaPipe.addEventListener('pose', (event) => {
 ## Retrieve smoothing
 Use it on your draw loop.
 ### .smoothDamp()
-Recommended
+```diff
++ Recommended over .lerp()
+```
 ```javascript
 const pose = smoother.smoothDamp() // updates and returns lerped MediapipeSkeleton or undefined (if nobody is here)
 // yourSkeleton.update(pose)
 ```
 ### .lerp()
-Alternative
 ```javascript
 const pose = smoother.lerp() // updates and returns smoothened MediapipeSkeleton or undefined (if nobody is here)
 // yourSkeleton.update(pose)
