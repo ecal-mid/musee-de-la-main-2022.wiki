@@ -5,7 +5,7 @@
 
 ---
 # Documentation
-Find it in the right column.
+Find it at the repo @ecal-mid/mediapipe
 
 # CDN
 ### Scripts
