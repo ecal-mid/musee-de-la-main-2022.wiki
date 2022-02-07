@@ -5,28 +5,4 @@
 
 ---
 # Documentation
-Find it at the repo @ecal-mid/mediapipe
-
-# CDN
-### Scripts
-- Skeleton - [skeleton.js](https://mediapipe.ecal-mid.ch/scripts/skeleton.js) ([doc](../wiki/Skeleton))
-- MediaPipeClient - [mediapipe-client.js](https://mediapipe.ecal-mid.ch/scripts/mediapipe-client.js) ([doc](../wiki/MediaPipeClient))
-- MediaPipeSmoothPose - [mediapipe-smooth-pose.js](https://mediapipe.ecal-mid.ch/scripts/mediapipe-smooth-pose.js) ([doc](../wiki/MediaPipeSmoothPose))
-- MediaPipePlayer (+ Recorder) - [mediapipe-player.js](https://mediapipe.ecal-mid.ch/scripts/mediapipe-smooth-pose.js) ([doc](../wiki/MediapipePlayer))
-
-### CSS
-- [reset.css](https://mediapipe.ecal-mid.ch/styles/reset.css)
-- [main.css](https://mediapipe.ecal-mid.ch/styles/main.css)
-
----
-# HTML example
-```html
-<link rel="stylesheet" href="https://mediapipe.ecal-mid.ch/styles/reset.css">
-<link rel="stylesheet" href="https://mediapipe.ecal-mid.ch/styles/main.css">
-<script src="https://mediapipe.ecal-mid.ch/scripts/mediapipe-client.js" type="module"></script>
-<script src="https://mediapipe.ecal-mid.ch/scripts/skeleton.js" type="module"></script>
-
-<!-- your main script here, make sure to put defer on it -->
-<script src="./js/main.js" defer></script>
-```
-If you use `import` modules, check out the [boilerplates](#Examples).
+# Find it at the repo [@ecal-mid/mediapipe](https://github.com/ecal-mid/mediapipe/wiki)
