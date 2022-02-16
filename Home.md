@@ -7,4 +7,4 @@ Welcome to the musee-de-la-main-2022 wiki!
 
 ---
 # Documentation
-# Find it at the repo [@ecal-mid/mediapipe](https://github.com/ecal-mid/mediapipe/wiki)
+# Find it at the repo [@ecal-mid/mediapipe](https://github.com/ecal-mid/mediapipe/)
